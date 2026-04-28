@@ -1,0 +1,7 @@
+data/
+resnet18_frozen.pth
+__pycache__/
+.DS_Store
+.claude/
+*.pyc
+*.pyo
